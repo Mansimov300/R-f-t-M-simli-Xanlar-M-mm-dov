@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maşın Reklam Xidmətləri</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fa;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(rgba(0, 136, 204, 0.8), rgba(0, 88, 150, 0.8)), url('https://images.unsplash.com/photo-1502877338535-766e1452684a') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        header h1 {
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .card h2 {
+            color: #0088cc;
+            margin-bottom: 10px;
+        }
+        .prices {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .price-box {
+            flex: 1;
+            min-width: 200px;
+            background: #0088cc;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: background 0.3s;
+        }
+        .price-box:hover {
+            background: #006699;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(-20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Rüfət Məsimli & Xanlar Məmmədov</h1>
+    <p>Peşəkar Maşın Reklam Xidmətləri</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Haqqımızda</h2>
+        <p>Biz, Rüfət Məsimli və Xanlar Məmmədov, peşəkar maşın reklam xidmətləri göstəririk. Müştərilərimizə həm normal, həm də VIP reklam variantları təklif edirik. Yüksək keyfiyyət, münasib qiymət və sürətli xidmət — əsas prinsiplərimizdir.</p>
+    </div>
+
+    <div class="card">
+        <h2>Əlaqə Məlumatları</h2>
+        <p><strong>📞 Rüfət Məsimli:</strong> 099-876-87-86</p>
+        <p><strong>📞 Xanlar Məmmədov:</strong> 055-710-65-15</p>
+    </div>
+
+    <div class="card">
+        <h2>Qiymətlər</h2>
+        <div class="prices">
+            <div class="price-box">
+                <h3>Normal</h3>
+                <p>10 manat</p>
+            </div>
+            <div class="price-box">
+                <h3>VIP</h3>
+                <p>15 manat</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Rüfət Məsimli & Xanlar Məmmədov | Maşın Reklam Xidmətləri</p>
+</footer>
+
+</body>
+</html>
